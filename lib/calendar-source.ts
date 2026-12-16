@@ -3,7 +3,7 @@ import type {CalendarData,CalendarEvent,CalendarMark} from "./calendar-types";
 import {MODULE_COLORS} from "./calendar.ts";
 
 // Mesmo arquivo público usado no calendário acadêmico de referência.
-export const SOURCE_ID="1AKTNmWtD7JsYijMohQ0-K7sdyng3FYgo";
+export const SOURCE_ID="1GeJBaRuI2oHv6biMVu3BCGl5h4Sk44kX";
 export const SOURCE_DOWNLOAD=`https://drive.usercontent.google.com/download?id=${SOURCE_ID}&export=download`;
 const normalized=(v:unknown)=>String(v??"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase().replace(/[_\s]+/g," ").trim();
 const clean=(v:unknown)=>String(v??"").replace(/\s+/g," ").trim();
